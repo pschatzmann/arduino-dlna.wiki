@@ -5,4 +5,4 @@ The other xml documents are provided as files:
 - [control.xml](https://github.com/pschatzmann/arduino-dlna-server/blob/main/docs/xml/MediaRenderer/control.xml) ([as header](https://github.com/pschatzmann/arduino-dlna-server/blob/main/src/DLNA/devices/MediaRenderer/control.h))
 - [transport.xml](https://github.com/pschatzmann/arduino-dlna-server/blob/main/docs/xml/MediaRenderer/transport.xml) ([as header](https://github.com/pschatzmann/arduino-dlna-server/blob/main/src/DLNA/devices/MediaRenderer/transport.h))
 
-The corresponding header files have been generated with the help of __xxd__.
+The corresponding header files have been generated with the help of __xxd__. This data will be stored in PROGMEM!
