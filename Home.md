@@ -1,1 +1,1 @@
--[Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
+- [Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
