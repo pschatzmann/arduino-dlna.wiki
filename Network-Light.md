@@ -1,7 +1,7 @@
 ## Device URL
 The network light which is part of the [gupnp-dlna-tools](https://wiki.gnome.org/Projects/GUPnP) is a sample test application that can be used easily because it is quite simple.
 
-It announces itself via UDP with
+It announces itself via __UDP__ with
 ```
 NOTIFY * HTTP/1.1.
 Host: 239.255.255.250:1900.
@@ -142,7 +142,7 @@ With this, we can now try to switch the power on with the help of SetTarget.
 
 ### Action: SwitchPower SetTarget
 
-This can be done with a HTTP Post to the control address
+This can be done with a __HTTP Post__ to the control address
 
 ```xml
 POST /SwitchPower/Control HTTP/1.1
