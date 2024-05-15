@@ -162,3 +162,38 @@ The post provides the following result:
 </s:Envelope>
 
 ```
+
+
+### Action: SwitchPower GetTarget
+
+We can also get the value with a HTTP Post to the control address
+
+```xml
+POST /SwitchPower/Control HTTP/1.1
+HOST: 192.168.1.35 43365
+CONTENT-TYPE: text/xml; charset="utf-8"
+SOAPACTION: "urn:schemas-upnp-org:service:SwitchPower:1#GetTarget"
+
+<?xml version="1.0"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"
+s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<s:Body>
+<u:GetTarget xmlns:u="urn:schemas-upnp-org:service:SwitchPower:1"/>
+</s:Body>
+</s:Envelope>
+```
+
+### Reply SwitchPower GetTarget
+
+The post provides the following result:
+
+```xml
+<?xml version="1.0"?><s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<s:Body>
+<u:GetTargetResponse xmlns:u="urn:schemas-upnp-org:service:SwitchPower:1">
+<RetTargetValue>0</RetTargetValue>
+</u:GetTargetResponse>
+</s:Body>
+</s:Envelope>
+```
+
