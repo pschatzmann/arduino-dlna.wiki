@@ -13,7 +13,7 @@ NT: upnp:rootdevice.
 USN: uuid:836edb54-5955-49b1-8cf7-8d054e34479e::upnp:rootdevice.
 ```
 
-The device url is available at http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
+So, the device url is available at http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
 
 ## Device XML
 
