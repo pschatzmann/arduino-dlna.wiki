@@ -1,6 +1,17 @@
 ## Device URL
-The network light which is part of the [gupnp-dlna-tools](https://wiki.gnome.org/Projects/GUPnP)
- is a sample test application that can be used easily because it is quite simple.
+The network light which is part of the [gupnp-dlna-tools](https://wiki.gnome.org/Projects/GUPnP) is a sample test application that can be used easily because it is quite simple.
+
+It announces itself via UDP with
+```
+NOTIFY * HTTP/1.1.
+Host: 239.255.255.250:1900.
+Cache-Control: max-age=1800.
+Location: http://192.168.1.35:41607/836edb54-5955-49b1-8cf7-8d054e34479e.xml.
+Server: Linux/6.5.0-35-generic UPnP/1.0 GUPnP/1.4.3.
+NTS: ssdp:alive.
+NT: upnp:rootdevice.
+USN: uuid:836edb54-5955-49b1-8cf7-8d054e34479e::upnp:rootdevice.
+```
 
 The device url is available at http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
 
