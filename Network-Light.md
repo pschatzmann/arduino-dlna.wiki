@@ -142,7 +142,7 @@ SOAPACTION: "urn:schemas-upnp-org:service:SwitchPower:1#SetTarget"
 s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
 <s:Body>
 <u:SetTarget xmlns:u="urn:schemas-upnp-org:service:SwitchPower:1">
-<newTargetValue>TRUE</newTargetValue>
+<newTargetValue>1</newTargetValue>
 </u:SetTarget>
 </s:Body>
 </s:Envelope>
@@ -191,7 +191,7 @@ The post provides the following result:
 <?xml version="1.0"?><s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/" s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
 <s:Body>
 <u:GetTargetResponse xmlns:u="urn:schemas-upnp-org:service:SwitchPower:1">
-<RetTargetValue>0</RetTargetValue>
+<RetTargetValue>1</RetTargetValue>
 </u:GetTargetResponse>
 </s:Body>
 </s:Envelope>
