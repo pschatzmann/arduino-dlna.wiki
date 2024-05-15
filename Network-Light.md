@@ -64,7 +64,7 @@ It provides 2 Services: SwitchPower and Dimming!
 
 ## Example Service SwitchPower
 
-The SwitchPower XML can be found at http://192.168.1.35:39377/xml/SwitchPower-scpd.xml and it provides:
+The SwitchPower service description XML can be found at http://192.168.1.35:39377/xml/SwitchPower-scpd.xml and it provides:
 
 ```xml
 <?xml version="1.0"?>
