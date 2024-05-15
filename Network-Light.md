@@ -1,5 +1,6 @@
 ## Device URL
-The network light is a sample test application that can be used easily because it is quite simple.
+The network light which is part of the [gupnp-dlna-tools](https://wiki.gnome.org/Projects/GUPnP)
+ is a sample test application that can be used easily because it is quite simple.
 The device url is available at http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
 
 ## Device XML
