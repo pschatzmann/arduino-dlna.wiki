@@ -1,10 +1,10 @@
 ## Device URL
-
-The device url is http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
+The network light is a sample test application that can be used easily because it is quite simple.
+The device url is available at http://192.168.1.35:39377/62c9fe67-c027-41b9-b026-9d4c4d697345.xml
 
 ## Device XML
 
-This provides the following result
+This provides the following device XML
 
 ```xml
 <?xml version="1.0"?>
@@ -60,10 +60,11 @@ This provides the following result
 </device>
 </root>
 ```
+It provides 2 Services: SwitchPower and Dimming!
 
-## Example SwitchPower
+## Example Service SwitchPower
 
-http://192.168.1.35:39377/xml/SwitchPower-scpd.xml
+The SwitchPower XML can be found at http://192.168.1.35:39377/xml/SwitchPower-scpd.xml and it provides:
 
 ```xml
 <?xml version="1.0"?>
@@ -124,8 +125,11 @@ http://192.168.1.35:39377/xml/SwitchPower-scpd.xml
 
 </scpd>
 ```
+We can now try to switch the power on with SetTarget. 
 
-### Action SwitchPower SetTarget
+### Action: SwitchPower SetTarget
+
+This can be done with a HTTP Post to the control address
 
 ```xml
 POST /SwitchPower/Control HTTP/1.1
@@ -145,6 +149,8 @@ s:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
 ```
 
 ### Reply SwitchPower SetTarget
+
+The post provides the following result:
 
 ```xml
 <?xml version="1.0"?>
