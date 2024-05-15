@@ -125,7 +125,7 @@ The SwitchPower service description XML (=SCPDURL) can be found at http://192.16
 
 </scpd>
 ```
-We can now try to switch the power on with SetTarget. 
+With this, we can now try to switch the power on with the help of SetTarget. 
 
 ### Action: SwitchPower SetTarget
 
