@@ -1,1 +1,2 @@
 - [Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
+- [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
