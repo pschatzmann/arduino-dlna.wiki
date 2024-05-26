@@ -1,6 +1,8 @@
 ## Device URL
 The network light which is part of the [gupnp-dlna-tools](https://wiki.gnome.org/Projects/GUPnP) is a sample test application that can be used easily because it is quite simple.
 
+We can use this to investigate the basic functionality and subsequently implement a control point which switches the light on and off.
+
 It announces itself via __UDP__ with
 ```
 NOTIFY * HTTP/1.1.
