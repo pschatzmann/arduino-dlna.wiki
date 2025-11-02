@@ -8,7 +8,7 @@ Though this technology is now more than 20 years old and can be considered obsol
 
 Implementing the **Digital Living Network Alliance (DLNA) standard on microcontrollers** presents a unique set of challenges, primarily due to the **inherent resource constraints** of these small, embedded devices. The protocol's foundation, **UPnP, demands a significant amount of memory** for XML parsing, device description, and maintaining an HTTP server for media delivery. Furthermore, the **computational overhead** of handling network discovery via multicast, managing SOAP actions for control, and processing audio codecs like **MP3 or AAC can easily overwhelm a microcontroller's limited processing power**. This is compounded by **network limitations**, where simplified TCP/IP stacks may struggle with the continuous, uninterrupted data streams required for audio playback, and **power considerations**, as the **"always available" nature of DLNA conflicts with the low-power operation** that many microcontroller applications require. 
 
-On the other hand, __modern microcontrollers like the ESP32 or the RP2040__ have enough resources to overcome these hurdles, with the help of a microcontroller friendly, optimized implementation!
+On the other hand, __modern microcontrollers like the ESP32 or the RP2040__ have enough resources and are powerful enough to overcome these hurdles, with the help of a microcontroller friendly, optimized implementation!
 
 ## Architecture
 
