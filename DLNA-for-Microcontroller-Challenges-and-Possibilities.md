@@ -25,5 +25,11 @@ The true intelligence of the system resides in the **Audio Control Points**. The
 The power of this architecture is fully realized when these components are **combined into complete systems**. A **Multi-Room Music System** might consist of a radio stream server, several speaker renderers in different rooms, and a central touchscreen control point. A **Smart Home Audio Alert System** could use the home automation hub as a server for alert sounds, small notification speakers as renderers, and motion sensors as automated control points to trigger location-specific audio warnings. Finally, a **Voice Intercom System** could be built from multiple devices that each act as both a server (for recording) and a renderer (for playback), with physical buttons to control which room receives the message.
 
 ## Conclusion
-In conclusion, while the DLNA standard presents some hurdles for microcontroller implementation, its logical separation of audio roles provides a clear roadmap for overcoming them. By building specialized devices that focus on a single task—serving, playing, or controlling audio—it is __entirely feasible__ to construct a powerful, flexible, and scalable whole-house audio system using affordable, resource-constrained hardware.
+## Conclusion
+
+In conclusion, while the DLNA standard presents some hurdles for microcontroller implementation, its logical separation of audio roles provides a clear roadmap for overcoming them. **What was once complex is now remarkably accessible** - with the **[arduino-dlna library](https://github.com/pschatzmann/arduino-dlna)**, building DLNA solutions has become straightforward and efficient.
+
+The library **handles the underlying protocol complexity**, allowing developers to focus on creating innovative audio applications rather than wrestling with XML parsing, UPnP discovery, and HTTP streaming. By building specialized devices that focus on a single task—serving, playing, or controlling audio—it is **not just feasible but practical** to construct powerful, flexible, and scalable whole-house audio systems using affordable, resource-constrained hardware.
+
+Whether you're creating a multi-room music system, smart home audio alerts, or custom media controllers, the combination of **DLNA's robust architecture** and **accessible open-source tools** makes professional-quality audio solutions achievable for makers and developers at any level.
 
