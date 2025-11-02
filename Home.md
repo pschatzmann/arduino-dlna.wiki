@@ -1,3 +1,4 @@
+- [Challenges and Possibilities](https://github.com/pschatzmann/arduino-dlna/wiki/DLNA-for-Microcontroller-Challenges-and-Possibilities)
 - [The Standard](https://github.com/pschatzmann/arduino-dlna/wiki/The-Standard)
 - [Implementation Approach](https://github.com/pschatzmann/arduino-dlna/wiki/Implementation-Approach)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
