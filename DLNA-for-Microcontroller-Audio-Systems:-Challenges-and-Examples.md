@@ -1,4 +1,3 @@
-# DLNA for Microcontrollers: Challenges and Audio-Specific Architecture
 
 ## Challenges of Implementing DLNA on Microcontrollers
 
