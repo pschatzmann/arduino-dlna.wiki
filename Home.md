@@ -1,4 +1,5 @@
 - [The Standard](https://github.com/pschatzmann/arduino-dlna/wiki/The-Standard)
+- [Implementation Approach](https://github.com/pschatzmann/arduino-dlna/wiki/Implementation-Approach)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
 - [Building Examples](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
 - [Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
