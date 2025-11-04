@@ -1,6 +1,6 @@
 ## Introduction
 
-Last year, I started to work on a DLNA library for Arduino. There are some current implementations, but they only implement "Control Points", but no "Devices". Now that the weather is getting colder, I decided to give this topic some more "love". 
+Last year, I started to work on a [DLNA library for Arduino](https://github.com/pschatzmann/arduino-dlna). There are some current implementations, but they only implement "Control Points", but no "Devices". Now that the weather is getting colder, I decided to give this topic some more "love". 
 
 The **Digital Living Network Alliance (DLNA)** aimed to establish interoperability among PCs, consumer appliances, and mobile devices across wired and wireless networks. The goal was to provide a **common solution for sharing digital media** and content services.
 
