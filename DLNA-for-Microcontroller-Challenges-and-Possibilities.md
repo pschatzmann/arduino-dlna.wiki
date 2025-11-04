@@ -14,11 +14,11 @@ On the other hand, __modern microcontrollers like the ESP32 or the RP2040__ soul
 
 Here is how I decided to address these challenges:
 
-- Do not not allocate RAM for the Soap XMLs, but generate them dynamically by writing the data using the Arduino Print API.
-- When receiving XML, parse xml fragments incrementally, so that we do not need to store the full XML in RAM but we can dynamically read the data with the Arduino Stream API.
-- Do not integrate any Audio functionality into the DLNA, but provide a flexible API, so that we can easily integrate other (Audio) libraries.  
-- Do not provide a full Soap implementation, but just provide a simple API to create and process SOAP actions and to provide replys.
-- Provide a simple API which can be used to implement the individual devices and control points. 
+- **Do not not store the Soap XMLs in RAM**, but generate them dynamically by writing the data using the Arduino Print API.
+- When receiving XML, **parse xml fragments incrementally**, so that we do not need to store the full XML in RAM but we can dynamically read the data with the Arduino Stream API.
+- Do not integrate any Audio functionality into the DLNA, but provide a **flexible API, so that we can easily integrate other (Audio) libraries**.  
+- Do not provide a full Soap implementation, but just provide a **simple API to create and process SOAP actions** and to provide replys.
+- Provide a **device class** and a **control point class** that provide the relevant functionality for implementing individual devices and control points. 
 
 
 ## Architecture
