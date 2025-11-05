@@ -33,7 +33,11 @@ On the output side, the **Audio Media Renderer** role is perfectly suited for cr
 
 The true intelligence of the system resides in the **Audio Control Points**. These are the **interfaces through which users interact** with the audio ecosystem. A microcontroller with a touchscreen can become a **Whole-House Audio Controller**, discovering all available servers and renderers, allowing a user to group rooms, adjust volumes, and select audio sources. For a more minimalist approach, a device with **physical rotary encoders and buttons** provides a **tactile Control Panel**, offering immediate, hands-on control without the need for a screen. More advanced still, a Control Point with **integrated voice recognition** can accept spoken commands, making the entire system accessible without lifting a finger.
 
-The power of this architecture is fully realized when these components are **combined into complete systems**. A **Multi-Room Music System** might consist of a radio stream server, several speaker renderers in different rooms, and a central touchscreen control point. A **Smart Home Audio Alert System** could use the home automation hub as a server for alert sounds, small notification speakers as renderers, and motion sensors as automated control points to trigger location-specific audio warnings. Finally, a **Voice Intercom System** could be built from multiple devices that each act as both a server (for recording) and a renderer (for playback), with physical buttons to control which room receives the message.
+The power of this architecture is fully realized when these components are **combined into complete systems**. A **Multi-Room Music System** might consist of a radio stream server, several speaker renderers in different rooms, and a central touchscreen control point. A **Smart Home Audio Alert System** could use the home automation hub as a server for alert sounds, small notification speakers as renderers, and motion sensors as automated control points to trigger location-specific audio warnings. Finally, a **Voice Intercom System** could be built from multiple devices that each act as both a server (for recording) and a renderer (for playback), with physical buttons to control which room receives the message. 
+
+In addition, the notion of Notifications allows you to control a device via a local API with the confidence that the state across all your controllers will be updated, consistent, and actual.
+
+ 
 
 ## Conclusion
 
