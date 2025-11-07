@@ -40,11 +40,4 @@ The power of this architecture is fully realized when these components are **com
 
 But the real beauty of it is, that you can intgrate your solution with the ***already existing applications** on Windows, Linux, Android ...
 
-## Conclusion
-
-In conclusion, while the DLNA standard presents some hurdles for microcontroller implementation, its logical separation of audio roles provides a clear roadmap for overcoming them. **What was once complex is now remarkably accessible** - with the **[arduino-dlna library](https://github.com/pschatzmann/arduino-dlna)**, building DLNA solutions has become straightforward and efficient.
-
-The library **handles the underlying protocol complexity**, allowing developers to focus on creating innovative audio applications rather than wrestling with XML parsing, UPnP discovery, and HTTP streaming. By building specialized devices that focus on a single task—serving, playing, or controlling audio—it is **not just feasible but practical** to construct powerful, flexible, and scalable whole-house audio systems using affordable, resource-constrained hardware.
-
-Whether you're creating a multi-room music system, smart home audio alerts, or custom media controllers, the combination of **DLNA's robust architecture** and **accessible open-source tools** makes professional-quality audio solutions achievable for makers and developers at any level.
 
