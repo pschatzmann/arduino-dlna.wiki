@@ -4,7 +4,7 @@ The major advantage of the DLNA architecture is it's **clear separation of conce
 In addition, the notion of **Notifications** will make sure that the state across all your controllers will be kept updated, consistent, and actual.
 
 
-## Examples
+## Example Applications
 
 For instance, a microcontroller can excel as a dedicated **Audio Media Server**. An **ESP32**, equipped with an internet connection, can function as a robust **Internet Radio Stream Server**, presenting a browsable list of stations to the network. Similarly, another ESP32 with a microphone can become a **Voice Message Server**, recording and serving audio memos as if they were tracks in a music library. This turns a simple microcontroller into a **distributed audio source**, providing content anywhere on the network.
 
@@ -15,4 +15,5 @@ The true intelligence of the system resides in the **Audio Control Points**. The
 The power of this architecture is fully realized when these components are **combined into complete systems**. A **Multi-Room Music System** might consist of a radio stream server, several speaker renderers in different rooms, and a central touchscreen control point. A **Smart Home Audio Alert System** could use the home automation hub as a server for alert sounds, small notification speakers as renderers, and motion sensors as automated control points to trigger location-specific audio warnings. Finally, a **Voice Intercom System** could be built from multiple devices that each act as both a server (for recording) and a renderer (for playback), with physical buttons to control which room receives the message. 
 
 But the real beauty of it is, that you can intgrate your solution with the ***already existing applications** on Windows, Linux, Android ...
+
 
