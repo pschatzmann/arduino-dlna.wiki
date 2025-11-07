@@ -8,7 +8,7 @@ The [DLNADevice](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1D
 
 - UDP communication is handled via a [Scheduler](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1Scheduler.html) and a [Device Request Parser](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1DLNADeviceRequestParser.html).
 - HTTP requests are handled with the bundled [TinyHttp Server](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1HttpServer.html).
-- XML service descriptions can be stored as char arrays in PROGMEM or generated dynamically using the [XMLPrinter](https://pschatzmann.github.io/arduino-dlna/structtiny__dlna_1_1XMLPrinter.html) class.
+- XML service descriptions can be stored as char arrays in PROGMEM, generated dynamically using the [XMLPrinter](https://pschatzmann.github.io/arduino-dlna/structtiny__dlna_1_1XMLPrinter.html) class or writing tags directly to the Arduino Print class.
 - XML Parsing can be done using the [XMLParser](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1XMLParser.html), [XMLParserPrint](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1XMLParserPrint.html) and [XMLAttributeParser](https://pschatzmann.github.io/arduino-dlna/classtiny__dlna_1_1XMLAttributeParser.html)
 - XML is generated dynamically and not stored in RAM
 
