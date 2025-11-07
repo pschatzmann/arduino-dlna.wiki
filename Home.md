@@ -2,7 +2,7 @@
 - [DLNA Architechture](https://github.com/pschatzmann/arduino-dlna/wiki/DLNA-Architechture)
 - [The DLNA Standard: References](https://github.com/pschatzmann/arduino-dlna/wiki/The-Standard)
 - [Recommended Applications](https://github.com/pschatzmann/arduino-dlna/wiki/Recommended-Applicatins)
-- [Design Components](https://github.com/pschatzmann/arduino-dlna/wiki/Implementation-Approach)
+- [Design Components](https://github.com/pschatzmann/arduino-dlna/wiki/Design-Components)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
 - [Building Examples](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
 - [Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
