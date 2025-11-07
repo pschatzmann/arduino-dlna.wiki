@@ -23,7 +23,7 @@ Here is how I decided to address these challenges:
 
 ## Architecture
 
-The major advantage of the DLNA architecture is it's **clear separation of concerns**. This split into specialized roles allows developers to create **focused, efficient devices** that, when combined, form a sophisticated whole-house audio system. The architecture is built around **three core components**: **Media Servers**, which store and distribute audio content; **Media Renderers**, which receive and play that audio; and **Control Points**, which act as the intelligent conductors, discovering devices and orchestrating playback between them. This **modularity** means a resource-constrained microcontroller **only needs to implement the services required for its specific role**, making the system feasible to build from the ground up.
+The major advantage of the DLNA architecture is it's **clear separation of concerns**. This split into specialized roles allows developers to create **focused, efficient devices** that, when combined, form a sophisticated whole-house audio system. The architecture is built around **three core components**: **Media Servers**, which store and distribute (e.g. audio) content; **Media Renderers**, which receive and play that audio; and **Control Points**, which act as the intelligent conductors, discovering devices and orchestrating playback between them. This **modularity** means a resource-constrained microcontroller **only needs to implement the services required for its specific role**, making the system feasible to build from the ground up.
 
 In addition, the notion of **Notifications** allows you to control a device via a local API with the confidence that the state across all your controllers will be updated, consistent, and actual.
 
