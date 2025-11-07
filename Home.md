@@ -1,6 +1,7 @@
 - [DLNA Challenges](https://github.com/pschatzmann/arduino-dlna/wiki/DLNA-for-Microcontroller-Challenges-and-Possibilities)
 - [DLNA Architechture](https://github.com/pschatzmann/arduino-dlna/wiki/DLNA-Architechture)
 - [The DLNA Standard: References](https://github.com/pschatzmann/arduino-dlna/wiki/The-Standard)
+- [Recommended Applications](https://github.com/pschatzmann/arduino-dlna/wiki/Recommended-Applicatins)
 - [Implementation Approach](https://github.com/pschatzmann/arduino-dlna/wiki/Implementation-Approach)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
 - [Building Examples](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
