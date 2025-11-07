@@ -12,6 +12,8 @@ Implementing the **Digital Living Network Alliance (DLNA) standard on microcontr
 
 On the other hand, __modern microcontrollers like the ESP32 or the RP2040__ sould have enough resources and should be powerful enough to overcome these hurdles, with the help of a **microcontroller friendly, optimized implementation**!
 
+## Design Decisions
+
 Here is how I decided to address these challenges:
 
 - **Do not not store the Soap XMLs in RAM**, but generate them dynamically by writing the data using the Arduino Print API.
