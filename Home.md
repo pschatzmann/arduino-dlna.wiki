@@ -4,5 +4,5 @@
 - [Recommended Applications](https://github.com/pschatzmann/arduino-dlna/wiki/Recommended-Applicatins)
 - [Design Components](https://github.com/pschatzmann/arduino-dlna/wiki/Design-Components)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
-- [Desktop Build](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
+- [Desktop Builds](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
 - [Media Renderer](https://github.com/pschatzmann/arduino-dlna-server/wiki/Media-Renderer)
