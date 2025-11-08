@@ -1,4 +1,5 @@
 This project can be built (and debugged) on the desktop using CMake.
+A regular build is done with:
 
 ```bash
 mkdir build
