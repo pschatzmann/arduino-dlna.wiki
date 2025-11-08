@@ -1,3 +1,5 @@
+This project can be built (and debugged) on the desktop using CMake.
+
 You can enable or disable building the example sketches with CMake. By default
 examples are built. To disable all examples:
 
