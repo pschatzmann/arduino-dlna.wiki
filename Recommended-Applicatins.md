@@ -10,5 +10,6 @@ The following lead functionality can be quite useful for testing the functionali
 
 - Hi-Fi Cast
 - Bubble UPnP
+- Radioplayer
 
 
