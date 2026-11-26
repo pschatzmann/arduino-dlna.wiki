@@ -4,4 +4,5 @@
 - [Recommended Applications](https://github.com/pschatzmann/arduino-dlna/wiki/Recommended-Applicatins)
 - [Design Components](https://github.com/pschatzmann/arduino-dlna/wiki/Design-Components)
 - [Network Light](https://github.com/pschatzmann/arduino-dlna/wiki/Network-Light)
+- [Serving Files from an SD Card](https://github.com/pschatzmann/arduino-dlna/wiki/Serving-Files-from-an-SD-Card)
 - [Desktop Builds](https://github.com/pschatzmann/arduino-dlna/wiki/Building-Examples)
